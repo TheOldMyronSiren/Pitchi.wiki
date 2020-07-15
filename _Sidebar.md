@@ -1,1 +1,4 @@
 * [Home](https://github.com/ChoerrySoul/Pitchi/wiki)
+* Guides
+* * Adding Words
+* * * [Add Word[s] Through GUI](https://github.com/ChoerrySoul/Pitchi/wiki/Add-Word(s)-Through-GUI)
