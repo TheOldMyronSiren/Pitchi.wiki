@@ -3,3 +3,4 @@
   * **Adding Words**
     * [Add Word[s] Through GUI](https://github.com/ChoerrySoul/Pitchi/wiki/Add-Word(s)-Through-GUI)
     * [Add Word[s] Through Text Editor]()
+  * [Importing Lists]()
