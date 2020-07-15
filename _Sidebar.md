@@ -8,3 +8,4 @@
     * [Remove Word(s) Through GUI](https://github.com/ChoerrySoul/Pitchi/wiki/Remove-Word(s)-Through-GUI)
     * [Remove Word(s) Through Text Editor](https://github.com/ChoerrySoul/Pitchi/wiki/Remove-Word(s)-Through-Text-Editor)
   * [Importing Lists](https://github.com/ChoerrySoul/Pitchi/wiki/Importing-Lists)
+  * [What Are INI Files](https://github.com/ChoerrySoul/Pitchi/wiki/What-Are-INI-Files)
