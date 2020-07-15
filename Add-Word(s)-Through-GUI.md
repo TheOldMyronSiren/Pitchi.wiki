@@ -1,7 +1,10 @@
 This page gives a simple step by step guide on how to add words to your currently active Pitchi list through the built in GUI.
 
+# Guide
 ### Reminder
 Make sure that whatever list you want to add a word to is the list that is currently active. The currently active list can be seen in the upper left hand corner of the Pitchi window.
+#
+
 ### Step 1
 Click the "Add" menu in the top menubar and select the "Add word..." menu.
 ### Step 2
