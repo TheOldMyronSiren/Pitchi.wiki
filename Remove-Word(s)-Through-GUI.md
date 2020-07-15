@@ -1,1 +1,1 @@
-Currently, there is no GUI method of removing words from a Pitchi list, however, it is a planned feature for the future. Please refer to the [Remove Word(s) Through Text Editor]() page for a guide on how to manually remove them.
+Currently, there is no GUI method of removing words from a Pitchi list, however, it is a planned feature for the future. Please refer to the [Remove Word(s) Through Text Editor](https://github.com/ChoerrySoul/Pitchi/wiki/Remove-Word(s)-Through-Text-Editor) page for a guide on how to manually remove them.
