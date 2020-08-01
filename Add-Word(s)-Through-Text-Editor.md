@@ -39,4 +39,4 @@ translation = Thank you for this meal
 notes = Used as a more polite variation of ごちそうさま.
 ```
 ### Step 3
-Once you are done adding all of your words to your Pitchi list, save the file as "YOUR_LIST_NAME.lst". You **must** save the file with a ".lst" file extension or else it will not be read. You can save this file wherever you like, however, Pitchi loads the master list (located in the "Data" folder in the applications local directory) by default. It is recommended to save your lists in that same directory.
+Once you are done adding all of your words to your Pitchi list, save the file as "YOUR_LIST_NAME.lst". You **must** save the file with a ".lst" file extension or else it will not be read. You can save this file wherever you like, however, Pitchi loads the master list (located in the "data" folder in the applications local directory) by default. It is recommended to save your lists in that same directory.
