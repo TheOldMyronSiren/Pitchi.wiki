@@ -29,7 +29,7 @@ pap = 3
 translation = Thank you for this meal
 notes = Used as a more polite variation of ごちそうさま.
 ```
-You can then add additional entries, change the option values as needed. If you enter the same word multiple times, the list **will not load**. Remove any duplicate entries for words. This does not affect words that entered using different kanji yet have the same hiragana pronunciation. Your Pitchi list should now look like this:
+You can then add additional entries, change the option values as needed. If you enter the same word multiple times, the list **will not load properly**. Remove any duplicate entries for words. This does not affect words that entered using different kanji yet have the same hiragana pronunciation. Your Pitchi list should now look like this:
 ```
 [ごちそうさまでした]
 mora = 9
