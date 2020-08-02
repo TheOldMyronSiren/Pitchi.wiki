@@ -13,4 +13,6 @@ Click the gear icon located just above the search bar.
 _***The list you are opening is the list you want to add words from, not the list you adding words to!***_
 Click the "Import...." button underneath the "File" section. Navigate to the list you wish to import and open it.
 ### Step 3
-A window will pop up telling you how many words were added to your currently active list and how many words (if any) were not added since they were flagged as duplicates. If you are wanting to remove a certain word from your currently active list, please refer to the [What Are INI Files](https://github.com/ChoerrySoul/Pitchi/wiki/What-Are-INI-Files) page for a breakdown of Pitchi lists are structured.
+A window will pop up telling you how many words were added to your currently active list and how many words (if any) were not added since they were flagged as duplicates. 
+
+If you are wanting to remove a certain word from your currently active list, please refer to the [What Are INI Files](https://github.com/ChoerrySoul/Pitchi/wiki/What-Are-INI-Files) and the [Add Word(s) Through Text Editor](https://github.com/ChoerrySoul/Pitchi/wiki/Add-Word(s)-Through-Text-Editor) pages for a breakdown of how Pitchi lists are structured and how to create/edit them.
