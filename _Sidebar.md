@@ -8,5 +8,6 @@
   * **Removing Words**
     * [Remove Word(s) Through GUI](https://github.com/ChoerrySoul/Pitchi/wiki/Remove-Word(s)-Through-GUI)
     * [Remove Word(s) Through Text Editor](https://github.com/ChoerrySoul/Pitchi/wiki/Remove-Word(s)-Through-Text-Editor)
-  
+
+  * [Creating Custom Themes](https://github.com/ChoerrySoul/Pitchi/wiki/Creating-Custom-Themes)
   * [What Are INI Files](https://github.com/ChoerrySoul/Pitchi/wiki/What-Are-INI-Files)
