@@ -3,7 +3,6 @@
 **Basic Info**
   * [Creating Custom Themes](https://github.com/ChoerrySoul/Pitchi/wiki/Creating-Custom-Themes)
   * [What Are INI Files](https://github.com/ChoerrySoul/Pitchi/wiki/What-Are-INI-Files)
-  * [What Are HDF5 Files](https://github.com/ChoerrySoul/Pitchi/wiki/What-Are-HDF5-Files)
   * [Why HDF5 Over INI](https://github.com/ChoerrySoul/Pitchi/wiki/Why-HDF5-Over-INI)
 
 
