@@ -1,7 +1,8 @@
 This page gives a simple step by step guide on how to add words to your currently active Pitchi list through a text editor. [Notepad++](https://notepad-plus-plus.org/downloads/) is recommended.
 
 # Change In Manual List Creation Since Version 0.4
-In an effort to keep Pitchi as lightweight as possible, we have moved away from using the INI file format for storing lists and adopted the HDF5 format. While this will cause list file sizes to be larger, they will be much faster to read and allow systems with low amounts of memory to load large lists. HDF5 files are more difficult to create for the general user, so we have implemented a built in method of converting lists created with the old INI format into lists with HDF5 format. This can be found in the settings menu under the File group. _Lists in the INI format will not load, nor will the be automatically converted._ A further explanation of the differences between INI and HDF5 can be found [here.](ChoerrySoul)
+In an effort to keep Pitchi as lightweight as possible, we have moved away from using the INI file format for storing lists and adopted the HDF5 format. While this will cause list file sizes to be larger, they will be much faster to read and allow systems with low amounts of memory to load large lists. HDF5 files are more difficult to create for the general user, so we have implemented a built in method of converting lists created with the old INI format into lists with HDF5 format. This can be found in the settings menu under the File group. 
+_Lists in the INI format will not load, nor will the be automatically converted._ A further explanation of the differences between INI and HDF5 can be found [here.](ChoerrySoul)
 
 
 # Basic Info - Read Before Editing!
