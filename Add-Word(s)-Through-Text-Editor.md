@@ -1,4 +1,9 @@
 This page gives a simple step by step guide on how to add words to your currently active Pitchi list through a text editor. [Notepad++](https://notepad-plus-plus.org/downloads/) is recommended.
+
+# Change In Manual List Creation Since Version 0.4
+In an effort to keep Pitchi as lightweight as possible, we have moved away from using the INI file format for storing lists and adopted the HDF5 format. While this will cause list file sizes to be larger, they will be much faster to read and allow systems with low amounts of memory to load large lists. A further explanation of the differences between INI and HDF5 can be found (here.)
+
+
 # Basic Info - Read Before Editing!
 Pitchi lists are nothing more than [INI](https://en.wikipedia.org/wiki/INI_file) files. If you are not familiar with how these files are formatted, please read the [What Are INI Files](https://github.com/ChoerrySoul/Pitchi/wiki/What-Are-INI-Files) page to get a breakdown of how they work. If you are already familiar with INI files, you can skip down to the guide below.
 
@@ -23,7 +28,7 @@ A completed word entry is as followed:
 ```
 [ごちそうさまでした]
 hira = ごちそうさまでした
-romaji = hochisōsamadeshita
+romaji = gochisōsamadeshita
 mora = 9
 pap = 3
 translation = Thank you for this meal
