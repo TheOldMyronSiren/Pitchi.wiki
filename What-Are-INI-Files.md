@@ -1,4 +1,5 @@
 # Change In Manual List Creation Since Version 0.4
+In an effort to keep Pitchi as lightweight as possible, we have moved away from using the INI file format for storing lists and adopted the HDF5 format. The information below is still relevant to how INI files work, however, Pitchi does not support lists created in INI. They can be converted using the tool under the File group in settings.
 
 # Why Do I Need To Know INI Files?
 Pitchi uses the INI files to store its list and theme information. While the system itself only consists of two parts, it can be intimidating if you have never edited config files before. This page will explain how they work and their structure so that you can create your own Pitchi lists and themes manually.
