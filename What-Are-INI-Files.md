@@ -1,3 +1,5 @@
+# Change In Manual List Creation Since Version 0.4
+
 # Why Do I Need To Know INI Files?
 Pitchi uses the INI files to store its list and theme information. While the system itself only consists of two parts, it can be intimidating if you have never edited config files before. This page will explain how they work and their structure so that you can create your own Pitchi lists and themes manually.
 
