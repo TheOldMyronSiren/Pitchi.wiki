@@ -4,4 +4,5 @@ While INI files are extremely easy to work with and small since they are purely 
 # What Makes HDF5 Different?
 The HDF5 file format alleviates the concern of memory limitations with larger lists. HDF5 files are structured in a hierarchy form, making loading specific data points extremely fast and lightweight. While hierarchy form might come off as an intimidating term, its actually something every computer user has encountered. 
 A good example of hierarchy data is the files stored on your computer. When looking at your computer hard drive, there a several folders (groups). This is the topmost layer of the data. Then within those folders, there are various files as well as more folders (or subgroups). This is the second layer of data. You can continue on down the chain of going into folders (groups/subgroups) until you find the specific file you want. The location of this file has a path associated with it. A picture located in your Pictures folder would have a path similar to:
+
 `D:\Users\YourUserName\Pictures\really-nice-picture.png`
